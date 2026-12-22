@@ -1,2 +1,3 @@
-# quand-pico-pique
-Quand Pico pique : album jeunesse sur la colère, l'opposition et le TOP, avec le Piquomètre gratuit à imprimer
+# Quand Pico pique
+
+Le site de l'album : https://mhanzezn-dev.github.io/quand-pico-pique/
