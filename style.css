@@ -54,6 +54,7 @@ main>section.bloc{padding:clamp(2.6rem,6vw,5rem) var(--marge);max-width:82rem;ma
 .liste{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.6rem clamp(1.4rem,3vw,3rem)}
 .liste li{border-top:5px solid var(--encre);padding-top:.8rem}
 .liste p{margin:0}
+@media(min-width:70rem){.cinq{grid-template-columns:repeat(5,1fr);column-gap:1.6rem}}
 .fond{background:#FFF0A8}.fond2{background:#E3F8FB}
 .offres{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem}
 .offre{background:#fff;border-radius:1.2rem;padding:1.5rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:.5rem}
