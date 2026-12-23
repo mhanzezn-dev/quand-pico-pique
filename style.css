@@ -31,6 +31,9 @@ nav a[aria-current]{text-decoration-thickness:.22em}
 .btn{display:inline-block;font-weight:700;font-size:1.13rem;line-height:1.2;padding:.85rem 1.35rem;border-radius:999px;text-decoration:none;background:var(--jaune);color:var(--encre);border:3px solid var(--encre)}
 .btn:hover{background:#fff}
 .btn.clair{background:transparent}.btn.clair:hover{background:#fff}
+.ruban{margin:0;max-width:none;background:var(--encre);color:#fff;padding:.75rem var(--marge);font-size:1.02rem;line-height:1.4;text-align:center}
+.ruban a{color:var(--jaune);font-weight:700;white-space:nowrap}
+.haut p.suite,.suite{margin:1rem 0 0;font-size:1.1rem;font-weight:700}
 .filou{--turquoise:#FEEC03;--jaune:#8FD9F5}
 .echo{--turquoise:#CDB9FF;--jaune:#FFE23D}
 .echo .couv{box-shadow:0 1.6rem 2.6rem -1rem #2b1b4e90}
