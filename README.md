@@ -13,6 +13,10 @@ Un album pour parler de la colère, de l'opposition et du TOP (trouble oppositio
 - [TOP ou TDAH : quelle différence ?](https://mhanzezn-dev.github.io/quand-pico-pique/top-et-tdah-difference.html)
 - [Livres sur le TOP : lequel choisir, et pour qui ?](https://mhanzezn-dev.github.io/quand-pico-pique/livres-sur-le-top-enfants-parents.html)
 
+## Pour les psychologues, les éducateurs et les enseignants
+
+- [Outils pour parler de la colère et du TOP avec un enfant, en séance](https://mhanzezn-dev.github.io/quand-pico-pique/outils-colere-top-psychologue-educateur.html)
+
 ## Les feuilles gratuites à imprimer (PDF)
 
 - [Le Piquomètre, un thermomètre de la colère](https://mhanzezn-dev.github.io/quand-pico-pique/thermometre-de-la-colere-a-imprimer.html)
