@@ -7,6 +7,7 @@ Un album pour parler de la colère, de l'opposition et du TOP (trouble oppositio
 ## Le TOP, expliqué aux enfants et aux adultes
 
 - [Un livre pour expliquer le TOP à un enfant](https://mhanzezn-dev.github.io/quand-pico-pique/livre-enfant-trouble-oppositionnel-top.html)
+- [TOP à 3, 4, 5, 6, 7 ou 8 ans : les signes selon l'âge](https://mhanzezn-dev.github.io/quand-pico-pique/top-enfant-signes-par-age.html)
 - [Il dit non à tout : normal ou TOP ?](https://mhanzezn-dev.github.io/quand-pico-pique/enfant-qui-dit-non-a-tout.html)
 - [Crise de colère d'un enfant TOP : que faire, étape par étape](https://mhanzezn-dev.github.io/quand-pico-pique/crise-de-colere-enfant-top-que-faire.html)
 - [TOP ou TDAH : quelle différence ?](https://mhanzezn-dev.github.io/quand-pico-pique/top-et-tdah-difference.html)
