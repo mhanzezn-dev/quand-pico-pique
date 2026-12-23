@@ -32,6 +32,8 @@ nav a[aria-current]{text-decoration-thickness:.22em}
 .btn:hover{background:#fff}
 .btn.clair{background:transparent}.btn.clair:hover{background:#fff}
 .filou{--turquoise:#FEEC03;--jaune:#8FD9F5}
+.echo{--turquoise:#CDB9FF;--jaune:#FFE23D}
+.echo .couv{box-shadow:0 1.6rem 2.6rem -1rem #2b1b4e90}
 .filou .couv{box-shadow:0 1.6rem 2.6rem -1rem #7a5b0080}
 .jauge{background:var(--encre);color:var(--creme);padding:clamp(1.8rem,4vw,3rem) var(--marge) clamp(2rem,4vw,3.2rem);text-align:center}
 .jauge h1,.jauge h2{font-size:clamp(1.6rem,3.6vw,2.5rem);margin:0 auto 1.4rem;max-width:26ch}
