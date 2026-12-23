@@ -1,7 +1,7 @@
 # Quand Pico pique
 
 Pico est un petit hérisson. Ses piquants se lèvent très, très vite : pour une chaussure, pour un jeu perdu, pour un « non ».
-Un album sur la colère, l'opposition et le TOP (trouble oppositionnel avec provocation), à lire dès 4 ans.
+Un album sur la colère, l'opposition et le TOP (trouble oppositionnel avec provocation), à lire dès 4 ans. Relu par une éducatrice spécialisée.
 
 **Le site : https://mhanzezn-dev.github.io/quand-pico-pique/**
 
