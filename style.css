@@ -67,6 +67,11 @@ main>section.bloc{padding:clamp(2.6rem,6vw,5rem) var(--marge);max-width:82rem;ma
 .texte h2{margin-top:2.6rem}.texte h2:first-child{margin-top:0}
 .texte li{margin-bottom:.55rem}
 .avis{margin:0 0 2rem;max-width:44rem}.avis blockquote{margin:0;font:700 clamp(1.35rem,2.6vw,1.85rem)/1.25 Grandstander,'Trebuchet MS',sans-serif;text-wrap:balance}.avis figcaption{margin-top:.7rem;font-size:1.02rem;line-height:1.5}
+.bande{background:var(--jaune);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1rem,3.4vw,2.6rem);align-items:center;padding:clamp(1.2rem,3vw,2rem) var(--marge)}
+.bande>a{display:block}.bande img{width:clamp(5.6rem,15vw,11rem);border-radius:.5rem;box-shadow:0 .9rem 1.4rem -.8rem #2A1610a0;rotate:-2deg}
+.bande h2{font-size:clamp(1.4rem,2.7vw,2rem);margin:0 0 .35rem}.bande p{margin:0}.bande .btns{margin:1rem 0 .8rem}.bande .btn{background:var(--encre);color:var(--creme)}.bande .btn:hover{background:#fff;color:var(--encre)}.bande .btn.clair{background:transparent;color:var(--encre)}.bande .btn.clair:hover{background:#fff}
+.bande .papier{font-size:1.02rem}
+.colos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.6rem 1.4rem}.colos img{border-radius:.5rem;box-shadow:0 .8rem 1.4rem -.8rem #2A161090;background:#fff;margin-bottom:.8rem}.colos p{margin:0}
 .note{font-size:.98rem;color:var(--brun)}
 details{border-top:3px solid var(--encre);padding:.95rem 0}details:last-of-type{border-bottom:3px solid var(--encre)}
 summary{font-weight:700;font-size:1.2rem;cursor:pointer}
@@ -77,5 +82,6 @@ th{font-family:Grandstander;font-weight:900;font-size:1.15rem;white-space:nowrap
 .envoi{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;padding:1.7rem var(--marge);background:var(--turquoise)}.envoi p{margin:0;font:700 1.3rem/1.3 Grandstander,'Trebuchet MS',sans-serif}
 footer{background:var(--encre);color:var(--creme);padding:2.4rem var(--marge) 2.8rem;font-size:1rem}
 footer p{max-width:70ch}footer nav{margin-bottom:1.2rem}
+@media(max-width:560px){.bande{align-items:start}.bande .btns{gap:.6rem}.bande .btn{font-size:1.02rem;padding:.75rem 1.1rem}}
 @media(max-width:760px){.haut .grille,.deux{grid-template-columns:minmax(0,1fr)}.couv{max-width:19rem;margin:auto}.etats{gap:.35rem}.etat{padding:.7rem .2rem .7rem;border-radius:.8rem}.etat[aria-pressed=true]{flex-grow:1.3}header{padding-bottom:.6rem}th{white-space:normal}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
