@@ -66,6 +66,7 @@ main>section.bloc{padding:clamp(2.6rem,6vw,5rem) var(--marge);max-width:82rem;ma
 .texte{max-width:46rem}
 .texte h2{margin-top:2.6rem}.texte h2:first-child{margin-top:0}
 .texte li{margin-bottom:.55rem}
+.avis{margin:0 0 2rem;max-width:44rem}.avis blockquote{margin:0;font:700 clamp(1.35rem,2.6vw,1.85rem)/1.25 Grandstander,'Trebuchet MS',sans-serif;text-wrap:balance}.avis figcaption{margin-top:.7rem;font-size:1.02rem;line-height:1.5}
 .note{font-size:.98rem;color:var(--brun)}
 details{border-top:3px solid var(--encre);padding:.95rem 0}details:last-of-type{border-bottom:3px solid var(--encre)}
 summary{font-weight:700;font-size:1.2rem;cursor:pointer}
