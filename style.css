@@ -70,7 +70,7 @@ main>section.bloc{padding:clamp(2.6rem,6vw,5rem) var(--marge);max-width:82rem;ma
 .texte{max-width:46rem}
 .texte h2{margin-top:2.6rem}.texte h2:first-child{margin-top:0}
 .texte li{margin-bottom:.55rem}
-.avis{margin:0 0 2rem;max-width:44rem}.avis blockquote{margin:0;font:700 clamp(1.35rem,2.6vw,1.85rem)/1.25 Grandstander,'Trebuchet MS',sans-serif;text-wrap:balance}.avis figcaption{margin-top:.7rem;font-size:1.02rem;line-height:1.5}
+.lecteurs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.8rem clamp(1.8rem,5vw,4rem);margin:0 0 2rem;max-width:76rem}.avis{margin:0;max-width:44rem}.avis blockquote{margin:0;font:700 clamp(1.35rem,2.6vw,1.85rem)/1.25 Grandstander,'Trebuchet MS',sans-serif;text-wrap:balance}.avis figcaption{margin-top:.7rem;font-size:1.02rem;line-height:1.5}
 .bande{background:var(--jaune);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1rem,3.4vw,2.6rem);align-items:center;padding:clamp(1.2rem,3vw,2rem) var(--marge)}
 .bande>a{display:block}.bande img{width:clamp(5.6rem,15vw,11rem);border-radius:.5rem;box-shadow:0 .9rem 1.4rem -.8rem #2A1610a0;rotate:-2deg}
 .bande h2{font-size:clamp(1.4rem,2.7vw,2rem);margin:0 0 .35rem}.bande p{margin:0}.bande .btns{margin:1rem 0 .8rem}.bande .btn{background:var(--encre);color:var(--creme)}.bande .btn:hover{background:#fff;color:var(--encre)}.bande .btn.clair{background:transparent;color:var(--encre)}.bande .btn.clair:hover{background:#fff}
