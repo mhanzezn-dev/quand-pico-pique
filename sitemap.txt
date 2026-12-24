@@ -20,6 +20,7 @@ https://mhanzezn-dev.github.io/quand-pico-pique/en/odd-in-the-classroom.html
 https://mhanzezn-dev.github.io/quand-pico-pique/en/calm-down-corner-printable.html
 https://mhanzezn-dev.github.io/quand-pico-pique/en/hedgehog-coloring-pages-anger.html
 https://mhanzezn-dev.github.io/quand-pico-pique/en/five-days-anger-activities.html
+https://mhanzezn-dev.github.io/quand-pico-pique/en/the-story-behind-pico.html
 https://mhanzezn-dev.github.io/quand-pico-pique/nl/
 https://mhanzezn-dev.github.io/quand-pico-pique/nl/prentenboek-over-odd.html
 https://mhanzezn-dev.github.io/quand-pico-pique/nl/boosheidsthermometer-printen.html
@@ -27,6 +28,7 @@ https://mhanzezn-dev.github.io/quand-pico-pique/nl/odd-in-de-klas.html
 https://mhanzezn-dev.github.io/quand-pico-pique/nl/rustig-hoekje-printen.html
 https://mhanzezn-dev.github.io/quand-pico-pique/nl/kleurplaat-egel-boos.html
 https://mhanzezn-dev.github.io/quand-pico-pique/nl/vijf-dagen-boosheid-activiteiten.html
+https://mhanzezn-dev.github.io/quand-pico-pique/nl/het-verhaal-achter-pico.html
 https://mhanzezn-dev.github.io/quand-pico-pique/es/
 https://mhanzezn-dev.github.io/quand-pico-pique/es/libro-infantil-trastorno-negativista-desafiante.html
 https://mhanzezn-dev.github.io/quand-pico-pique/es/termometro-de-la-rabia-para-imprimir.html
@@ -34,6 +36,7 @@ https://mhanzezn-dev.github.io/quand-pico-pique/es/tnd-en-clase-ficha-para-maest
 https://mhanzezn-dev.github.io/quand-pico-pique/es/rincon-de-la-calma-para-imprimir.html
 https://mhanzezn-dev.github.io/quand-pico-pique/es/dibujos-de-erizos-para-colorear.html
 https://mhanzezn-dev.github.io/quand-pico-pique/es/actividades-para-trabajar-la-rabia.html
+https://mhanzezn-dev.github.io/quand-pico-pique/es/la-historia-de-nico.html
 https://mhanzezn-dev.github.io/quand-pico-pique/de/
 https://mhanzezn-dev.github.io/quand-pico-pique/de/kinderbuch-ueber-odd.html
 https://mhanzezn-dev.github.io/quand-pico-pique/de/wutthermometer-zum-ausdrucken.html
@@ -41,6 +44,7 @@ https://mhanzezn-dev.github.io/quand-pico-pique/de/odd-in-der-schule-tipps.html
 https://mhanzezn-dev.github.io/quand-pico-pique/de/ruhige-ecke-plakat.html
 https://mhanzezn-dev.github.io/quand-pico-pique/de/ausmalbild-igel-wut.html
 https://mhanzezn-dev.github.io/quand-pico-pique/de/uebungen-wut-kinder-fuenf-tage.html
+https://mhanzezn-dev.github.io/quand-pico-pique/de/die-geschichte-hinter-pico.html
 https://mhanzezn-dev.github.io/quand-pico-pique/pt/
 https://mhanzezn-dev.github.io/quand-pico-pique/pt/livro-infantil-sobre-tod.html
 https://mhanzezn-dev.github.io/quand-pico-pique/pt/termometro-da-raiva-para-imprimir.html
@@ -48,3 +52,4 @@ https://mhanzezn-dev.github.io/quand-pico-pique/pt/tod-na-escola-ficha-para-prof
 https://mhanzezn-dev.github.io/quand-pico-pique/pt/cantinho-da-calma-para-imprimir.html
 https://mhanzezn-dev.github.io/quand-pico-pique/pt/desenho-de-ourico-para-colorir.html
 https://mhanzezn-dev.github.io/quand-pico-pique/pt/atividades-sobre-raiva-cinco-dias.html
+https://mhanzezn-dev.github.io/quand-pico-pique/pt/a-historia-do-nico.html
