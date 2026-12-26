@@ -23,7 +23,9 @@ Un album sur la colère, l'opposition et le TOP (trouble oppositionnel avec prov
 
 ## Le livre
 
-[L'album en PDF et le kit de 10 feuilles à imprimer](https://payhip.com/b/SWN4k). Le livre papier arrive sur Amazon.
+[Lire le début en ligne](https://quandpicopique.com/lire-le-debut.html), gratuit.
+
+[L'album en PDF et le kit de 10 feuilles à imprimer](https://boutique.quandpicopique.com/b/SWN4k), 9,90 €. [Le livre papier](https://www.amazon.fr/dp/B0HXQGGXG4), 40 pages, sur Amazon.
 
 Ces pages et ces feuilles aident à parler avec un enfant de ce qui lui arrive. Elles ne remplacent pas l'avis d'un professionnel.
 
