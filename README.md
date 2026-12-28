@@ -1,9 +1,15 @@
 # Quand Pico pique
 
 Pico est un petit hérisson. Ses piquants se lèvent très, très vite : pour une chaussure, pour un jeu perdu, pour un « non ».
-Un album sur la colère, l'opposition et le TOP (trouble oppositionnel avec provocation), à lire dès 4 ans. Relu par une éducatrice spécialisée.
+Un album sur la colère, l'opposition et le TOP (trouble oppositionnel avec provocation), à lire dès 4 ans. Relu par trois professionnelles.
 
 **Le site : https://quandpicopique.com/**
+
+## Le livre
+
+[Lire le début en ligne](https://quandpicopique.com/lire-le-debut.html), gratuit.
+
+[Le livre papier](https://www.amazon.fr/dp/B0HXQGGXG4), 40 pages, 12,90 € sur Amazon. [L'album en PDF et le kit de 10 feuilles à imprimer](https://boutique.quandpicopique.com/b/SWN4k), 9,90 €.
 
 ## Gratuit, à imprimer
 
@@ -21,11 +27,9 @@ Un album sur la colère, l'opposition et le TOP (trouble oppositionnel avec prov
 - [Les livres sur le TOP](https://quandpicopique.com/livres-sur-le-top-enfants-parents.html)
 - [Les livres sur la colère, de 2 à 8 ans](https://quandpicopique.com/livre-colere-enfant.html)
 
-## Le livre
+## Et pour le TDAH
 
-[Lire le début en ligne](https://quandpicopique.com/lire-le-debut.html), gratuit.
-
-[L'album en PDF et le kit de 10 feuilles à imprimer](https://boutique.quandpicopique.com/b/SWN4k), 9,90 €. [Le livre papier](https://www.amazon.fr/dp/B0HXQGGXG4), 40 pages, sur Amazon.
+[Quand Filou file](https://quandpicopique.com/livre-enfant-tdah.html), l'histoire d'un écureuil qui a la tête trop pleine.
 
 Ces pages et ces feuilles aident à parler avec un enfant de ce qui lui arrive. Elles ne remplacent pas l'avis d'un professionnel.
 
